@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>科学素养知识答题</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            padding: 40px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #667eea;
+            margin-bottom: 30px;
+            font-size: 32px;
+        }
+
+        .student-info {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        .student-info h2 {
+            color: #764ba2;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        .timer {
+            background: #fff3cd;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            text-align: center;
+            border: 2px solid #ffc107;
+        }
+
+        .timer h2 {
+            color: #856404;
+            font-size: 20px;
+        }
+
+        .timer #timer {
+            font-size: 28px;
+            font-weight: bold;
+            color: #dc3545;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            color: #333;
+            font-weight: bold;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .question-section {
+            margin-bottom: 40px;
+        }
+
+        .question-section h2 {
+            color: #764ba2;
+            margin-bottom: 20px;
+            font-size: 22px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        .question {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            transition: transform 0.3s;
+        }
+
+        .question:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .question h3 {
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+
+        .question-number {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            text-align: center;
+            border-radius: 50%;
+            margin-right: 10px;
+            font-size: 14px;
+        }
+
+        .options {
+            margin-left: 40px;
+        }
+
+        .option {
+            margin-bottom: 10px;
+            padding: 10px;
+            background: white;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s;
+            border: 2px solid transparent;
+        }
+
+        .option:hover {
+            background: #e9ecef;
+        }
+
+        .option input[type="radio"] {
+            margin-right: 10px;
+        }
+
+        .option input[type="radio"]:checked + span {
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        .option.selected {
+            border-color: #667eea;
+            background: #e7f3ff;
+        }
+
+        .submit-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .submit-btn:disabled {
+            background: linear-gradient(135deg, #9ca3af 0%, #6b7280 100%);
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .submitting {
+            position: relative;
+        }
+
+        .submitting::after {
+            content: '提交中...';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: inherit;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+        }
+
+        .error-message {
+            display: none;
+            background: #fee;
+            border: 2px solid #f87171;
+            color: #dc2626;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .error-message h2 {
+            margin-bottom: 15px;
+        }
+
+        .error-message p {
+            margin: 10px 0;
+        }
+
+        .retry-btn {
+            margin-top: 15px;
+            padding: 12px 30px;
+            background: #dc2626;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .retry-btn:hover {
+            background: #b91c1c;
+        }
+
+        .result {
+            display: none;
+            text-align: center;
+            padding: 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+
+        .result h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .score {
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .result-details {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        .result-details p {
+            margin: 10px 0;
+            font-size: 18px;
+        }
+
+        .correct-answers {
+            color: #4ade80;
+        }
+
+        .wrong-answers {
+            color: #f87171;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            .question h3 {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎓 科学素养知识答题</h1>
+        
+        <div class="student-info">
+            <h2>📝 学生信息</h2>
+            <div class="form-group">
+                <label for="studentName">姓名：</label>
+                <input type="text" id="studentName" placeholder="请输入你的姓名" required>
+            </div>
+            <div class="form-group">
+                <label for="studentClass">班级：</label>
+                <input type="text" id="studentClass" placeholder="例如：3" required>
+            </div>
+            <div class="form-group">
+                <label for="studentNumber">学号：</label>
+                <input type="text" id="studentNumber" placeholder="请输入你的学号" required>
+            </div>
+        </div>
+
+        <div class="timer">
+            <h2>⏱️ 剩余时间：<span id="timer">30:00</span></h2>
+        </div>
+
+        <form id="examForm">
+            <div class="question-section">
+                <h2>一、选择题（每题2分，共100分）</h2>
+                <div id="choiceQuestions"></div>
+            </div>
+
+            <button type="submit" class="submit-btn">📤 提交答案</button>
+        </form>
+
+        <div class="result" id="result">
+            <h2>🎉 考试完成！</h2>
+            <div class="score" id="finalScore">0</div>
+            <div class="result-details">
+                <p id="studentInfo"></p>
+                <p class="correct-answers">✅ 正确：<span id="correctCount">0</span> 题</p>
+                <p class="wrong-answers">❌ 错误：<span id="wrongCount">0</span> 题</p>
+                <p>⚪ 未答：<span id="unansweredCount">0</span> 题</p>
+                <p>📊 总分：<span id="totalScore">0</span>/100 分</p>
+            </div>
+        </div>
+
+        <div class="error-message" id="errorMessage">
+            <h2>⚠️ 提交失败</h2>
+            <p id="errorText"></p>
+            <p>请检查网络连接后点击下方按钮重试</p>
+            <button class="retry-btn" onclick="retrySubmit()">🔄 重新提交</button>
+        </div>
+    </div>
+
+    <script>
+        // 题目数据
+        let allChoiceQuestions = [];
+        let allJudgeQuestions = [];
+        let choiceQuestions = [];
+        let judgeQuestions = [];
+
+        // 随机排序数组
+        function shuffleArray(array) {
+            const newArray = [...array];
+            for (let i = newArray.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [newArray[i], newArray[j]] = [newArray[j], newArray[i]];
+            }
+            return newArray;
+        }
+
+        // 从服务器加载题目
+        async function loadQuestions() {
+            try {
+                const response = await fetch('/api/questions');
+                if (!response.ok) {
+                    throw new Error('加载题目失败');
+                }
+                const data = await response.json();
+                allChoiceQuestions = data.choiceQuestions || [];
+                allJudgeQuestions = data.judgeQuestions || [];
+                
+                // 随机打乱题目
+                choiceQuestions = shuffleArray(allChoiceQuestions);
+                judgeQuestions = shuffleArray(allJudgeQuestions);
+                
+                // 渲染题目
+                renderChoiceQuestions();
+                renderJudgeQuestions();
+            } catch (error) {
+                console.error('加载题目错误：', error);
+                alert('加载题目失败，请刷新页面重试');
+            }
+        }
+
+        // 考试时间限制（30分钟 = 1800秒）
+        const examTime = 1800;
+        let timeRemaining = examTime;
+        let timerInterval;
+        let isSubmitting = false;  // 防止重复提交
+        let currentExamData = null;  // 保存当前考试数据，用于重试
+
+        // 渲染选择题
+        function renderChoiceQuestions() {
+            const container = document.getElementById('choiceQuestions');
+            choiceQuestions.forEach((q, index) => {
+                const questionDiv = document.createElement('div');
+                questionDiv.className = 'question';
+                questionDiv.innerHTML = `
+                    <h3><span class="question-number">${index + 1}</span>${q.question}</h3>
+                    <div class="options">
+                        ${q.options.map((opt, i) => `
+                            <div class="option" onclick="selectOption(this, 'choice${index}')">
+                                <input type="radio" name="choice${index}" value="${i}" id="choice${index}_${i}">
+                                <span>${opt}</span>
+                            </div>
+                        `).join('')}
+                    </div>
+                `;
+                container.appendChild(questionDiv);
+            });
+        }
+
+        // 渲染判断题
+        function renderJudgeQuestions() {
+            const container = document.getElementById('judgeQuestions');
+            judgeQuestions.forEach((q, index) => {
+                const questionDiv = document.createElement('div');
+                questionDiv.className = 'question';
+                questionDiv.innerHTML = `
+                    <h3><span class="question-number">${index + 1}</span>${q.question}</h3>
+                    <div class="options">
+                        <div class="option" onclick="selectOption(this, 'judge${index}')">
+                            <input type="radio" name="judge${index}" value="true" id="judge${index}_true">
+                            <span>✅ 正确</span>
+                        </div>
+                        <div class="option" onclick="selectOption(this, 'judge${index}')">
+                            <input type="radio" name="judge${index}" value="false" id="judge${index}_false">
+                            <span>❌ 错误</span>
+                        </div>
+                    </div>
+                `;
+                container.appendChild(questionDiv);
+            });
+        }
+
+        // 选择选项
+        function selectOption(element, name) {
+            const options = document.querySelectorAll(`input[name="${name}"]`);
+            options.forEach(opt => {
+                opt.parentElement.classList.remove('selected');
+            });
+            element.classList.add('selected');
+            element.querySelector('input').checked = true;
+        }
+
+        // 更新计时器
+        function updateTimer() {
+            const minutes = Math.floor(timeRemaining / 60);
+            const seconds = timeRemaining % 60;
+            document.getElementById('timer').textContent = 
+                `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+
+            if (timeRemaining <= 0) {
+                clearInterval(timerInterval);
+                alert('考试时间到！系统将自动提交你的答案。');
+                submitExam();
+            } else {
+                timeRemaining--;
+            }
+        }
+
+        // 提交答案
+        function submitExam() {
+            // 防止重复提交
+            if (isSubmitting) {
+                console.log('正在提交中，请勿重复点击');
+                return;
+            }
+
+            // 获取学生信息
+            const name = document.getElementById('studentName').value;
+            const className = document.getElementById('studentClass').value;
+            const number = document.getElementById('studentNumber').value;
+
+            if (!name || !className || !number) {
+                alert('请填写完整的学生信息！');
+                return;
+            }
+
+            let choiceCorrectCount = 0;
+            let choiceWrongCount = 0;
+            let choiceUnansweredCount = 0;
+            let judgeCorrectCount = 0;
+            let judgeWrongCount = 0;
+            let judgeUnansweredCount = 0;
+
+            // 记录每道题的答题详情
+            const answerDetails = [];
+
+            // 检查选择题
+            choiceQuestions.forEach((q, index) => {
+                const selected = document.querySelector(`input[name="choice${index}"]:checked`);
+                const questionId = `choice_${index}`;
+                let studentAnswer = null;
+                let isCorrect = false;
+
+                if (selected) {
+                    studentAnswer = parseInt(selected.value);
+                    if (studentAnswer === q.answer) {
+                        choiceCorrectCount++;
+                        isCorrect = true;
+                    } else {
+                        choiceWrongCount++;
+                    }
+                } else {
+                    choiceUnansweredCount++;
+                }
+
+                answerDetails.push({
+                    questionId: questionId,
+                    questionType: 'choice',
+                    questionIndex: index,
+                    question: q.question,
+                    studentAnswer: studentAnswer,
+                    correctAnswer: q.answer,
+                    isCorrect: isCorrect,
+                    isUnanswered: !selected
+                });
+            });
+
+            // 检查判断题
+            judgeQuestions.forEach((q, index) => {
+                const selected = document.querySelector(`input[name="judge${index}"]:checked`);
+                const questionId = `judge_${index}`;
+                let studentAnswer = null;
+                let isCorrect = false;
+
+                if (selected) {
+                    studentAnswer = selected.value;
+                    if (selected.value === String(q.answer)) {
+                        judgeCorrectCount++;
+                        isCorrect = true;
+                    } else {
+                        judgeWrongCount++;
+                    }
+                } else {
+                    judgeUnansweredCount++;
+                }
+
+                answerDetails.push({
+                    questionId: questionId,
+                    questionType: 'judge',
+                    questionIndex: index,
+                    question: q.question,
+                    studentAnswer: studentAnswer,
+                    correctAnswer: String(q.answer),
+                    isCorrect: isCorrect,
+                    isUnanswered: !selected
+                });
+            });
+
+            const correctCount = choiceCorrectCount + judgeCorrectCount;
+            const wrongCount = choiceWrongCount + judgeWrongCount;
+            const unansweredCount = choiceUnansweredCount + judgeUnansweredCount;
+
+            // 计算分数（选择题50道，每题2分，共100分）
+            const choiceScore = choiceCorrectCount * 2;
+            const judgeScore = 0;  // 无判断题
+            const totalScore = Math.round(choiceScore + judgeScore);
+
+            // 准备提交数据
+            const examData = {
+                name: name,
+                className: className,
+                studentNumber: number,
+                score: totalScore,
+                choiceCorrectCount: choiceCorrectCount,
+                choiceWrongCount: choiceWrongCount,
+                choiceUnansweredCount: choiceUnansweredCount,
+                judgeCorrectCount: judgeCorrectCount,
+                judgeWrongCount: judgeWrongCount,
+                judgeUnansweredCount: judgeUnansweredCount,
+                correctCount: correctCount,
+                wrongCount: wrongCount,
+                unansweredCount: unansweredCount,
+                answerDetails: answerDetails,
+                submitTime: new Date().toISOString(),
+                timeUsed: examTime - timeRemaining
+            };
+
+            // 保存数据用于重试
+            currentExamData = examData;
+
+            // 设置提交状态
+            isSubmitting = true;
+            const submitBtn = document.querySelector('.submit-btn');
+            submitBtn.disabled = true;
+            submitBtn.classList.add('submitting');
+
+            // 提交到后端
+            fetch('/api/submit', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(examData)
+            })
+            .then(response => {
+                if (!response.ok) {
+                    return response.json().then(err => {
+                        throw new Error(err.error || '提交失败');
+                    });
+                }
+                return response.json();
+            })
+            .then(data => {
+                console.log('成绩提交成功：', data);
+                isSubmitting = false;  // 重置状态
+                if (data.submitCount && data.submitCount > 1) {
+                    alert(`成绩更新成功！这是第 ${data.submitCount} 次提交（最多3次）`);
+                } else {
+                    alert('成绩提交成功！');
+                }
+                displayResult(examData);
+            })
+            .catch(error => {
+                console.error('提交失败：', error);
+                isSubmitting = false;  // 重置状态
+                const submitBtn = document.querySelector('.submit-btn');
+                submitBtn.disabled = false;
+                submitBtn.classList.remove('submitting');
+
+                // 显示错误界面，不显示成功界面
+                showError(error.message || '网络错误，请重试');
+            });
+        }
+
+        // 显示错误界面
+        function showError(message) {
+            document.getElementById('errorText').textContent = message;
+            document.getElementById('errorMessage').style.display = 'block';
+            document.getElementById('examForm').style.display = 'none';
+        }
+
+        // 重试提交
+        function retrySubmit() {
+            document.getElementById('errorMessage').style.display = 'none';
+            document.getElementById('examForm').style.display = 'block';
+
+            if (currentExamData) {
+                // 设置提交状态
+                isSubmitting = true;
+                const submitBtn = document.querySelector('.submit-btn');
+                submitBtn.disabled = true;
+                submitBtn.classList.add('submitting');
+
+                // 重新提交
+                fetch('/api/submit', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(currentExamData)
+                })
+                .then(response => {
+                    if (!response.ok) {
+                        return response.json().then(err => {
+                            throw new Error(err.error || '提交失败');
+                        });
+                    }
+                    return response.json();
+                })
+                .then(data => {
+                    console.log('成绩提交成功：', data);
+                    isSubmitting = false;
+                    alert('重试提交成功！');
+                    displayResult(currentExamData);
+                })
+                .catch(error => {
+                    console.error('重试提交失败：', error);
+                    isSubmitting = false;
+                    const submitBtn = document.querySelector('.submit-btn');
+                    submitBtn.disabled = false;
+                    submitBtn.classList.remove('submitting');
+                    showError(error.message || '网络错误，请重试');
+                });
+            }
+        }
+
+        // 显示结果
+        function displayResult(examData) {
+            document.getElementById('studentInfo').innerHTML = `
+                👤 姓名：${examData.name}<br>
+                🏫 班级：${examData.className}<br>
+                🆔 学号：${examData.studentNumber}
+            `;
+            document.getElementById('correctCount').textContent = examData.correctCount;
+            document.getElementById('wrongCount').textContent = examData.wrongCount;
+            document.getElementById('unansweredCount').textContent = examData.unansweredCount;
+            document.getElementById('totalScore').textContent = examData.score;
+            document.getElementById('finalScore').textContent = examData.score + '分';
+
+            document.getElementById('examForm').style.display = 'none';
+            document.getElementById('result').style.display = 'block';
+        }
+
+        // 表单提交事件
+        document.getElementById('examForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            if (confirm('确定要提交答案吗？提交后无法修改！')) {
+                clearInterval(timerInterval);
+                submitExam();
+            }
+        });
+
+        // 初始化
+        loadQuestions().then(() => {
+            timerInterval = setInterval(updateTimer, 1000);
+        });
+    </script>
+</body>
+</html>

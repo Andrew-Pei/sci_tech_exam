@@ -1,0 +1,2609 @@
+[
+  {
+    "name": "1",
+    "className": "1",
+    "studentNumber": "1",
+    "score": 0,
+    "choiceCorrectCount": 0,
+    "choiceWrongCount": 2,
+    "choiceUnansweredCount": 48,
+    "judgeCorrectCount": 0,
+    "judgeWrongCount": 0,
+    "judgeUnansweredCount": 0,
+    "correctCount": 0,
+    "wrongCount": 2,
+    "unansweredCount": 48,
+    "answerDetails": [
+      {
+        "questionId": "choice_0",
+        "questionType": "choice",
+        "questionIndex": 0,
+        "question": "舌头能让我们感受到食物的味道，是因为舌头表面布满了味蕾。舌头上不同区域的味蕾，对不同味道的敏感度不同，以下说法有误的是",
+        "studentAnswer": "舌",
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": false
+      },
+      {
+        "questionId": "choice_1",
+        "questionType": "choice",
+        "questionIndex": 1,
+        "question": "大力弘扬科学家勇攀高峰、敢为人先的创新精神。下列科学家与其主要成就的对应关系正确的是",
+        "studentAnswer": "屠",
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": false
+      },
+      {
+        "questionId": "choice_2",
+        "questionType": "choice",
+        "questionIndex": 2,
+        "question": "下列哪种能源被广泛认为是最清洁、最可持续的可再生能源之一？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_3",
+        "questionType": "choice",
+        "questionIndex": 3,
+        "question": "2024年9月1日，在《开学第一课：可爱的中国》里，高原精灵雪豹闯进我们的视野。在青藏高原这片拥有独特地理特征和气候条件的土地上，雪豹以其独特的魅力和生存智慧，成为高原生态系统中不可或缺的一部分。下面有关高原生态系统说法正确的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_4",
+        "questionType": "choice",
+        "questionIndex": 4,
+        "question": "以下哪项技术是电动汽车得以运行的核心技术？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_5",
+        "questionType": "choice",
+        "questionIndex": 5,
+        "question": "当你把一根橡皮筋拉伸后再放开，橡皮筋会怎样？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_6",
+        "questionType": "choice",
+        "questionIndex": 6,
+        "question": "重庆，这座以\"火炉\"著称的城市，在今年夏天再次站上了全国\"热搜榜\"的巅峰。2024年重庆市持续高温天气突破70天，创下1949年以来新高。为了缓解这种极端的气象状况，重庆境内的多个地方纷纷启动了人工降雨措施。关于人工降雨，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_7",
+        "questionType": "choice",
+        "questionIndex": 7,
+        "question": "翻翻家里的医药箱，我们会发现有些大体积的药瓶，只用了不到三分之二的空间来装药，有的药瓶甚至只有几粒。关于这个现象，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_8",
+        "questionType": "choice",
+        "questionIndex": 8,
+        "question": "随着服务机器人在家庭和商业环境中的广泛应用，编程中加入情感识别功能成为新的发展方向。以下哪项技术在提升机器人情感识别能力中起到了关键作用？",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_9",
+        "questionType": "choice",
+        "questionIndex": 9,
+        "question": "最近，小酷龙迷上了用视频记录生活，在小酷龙编辑部的一次集体出游中，小酷龙用相机拍下了大量的素材，但当他开始剪辑时，才发现大量的音频文件受损。于是小酷龙开始学习声音的科学知识，尝试给视频重新配音。下列有关声音的说法中，有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_10",
+        "questionType": "choice",
+        "questionIndex": 10,
+        "question": "在过去，可可西里的生态环境遭受了严重破坏。而近年来，保护区的植被覆盖率得到了大幅提高，野生动物的数量也在恢复性地增加，这些成果都离不开守护者们的坚持与奉献。关于可可西里生命摇篮的守护者们，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_11",
+        "questionType": "choice",
+        "questionIndex": 11,
+        "question": "硫，就像元素界的旅行者，它的足迹遍布整个地球。从火山岩释放出的硫磺（单质硫）到溶解在江河湖海水体中的硫酸盐；从空气里的二氧化硫到岩石中看起来类似黄金的黄铁矿（二硫化铁），硫元素的身影简直无处不在，关于硫元素说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_12",
+        "questionType": "choice",
+        "questionIndex": 12,
+        "question": "新型二维材料石墨烯因其优异的性能在科技界备受瞩目。以下哪项特性是石墨烯的突出特点？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_13",
+        "questionType": "choice",
+        "questionIndex": 13,
+        "question": "在考虑建造一座跨海大桥时，下列哪种做法最能体现技术工程与社会的良性互动？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_14",
+        "questionType": "choice",
+        "questionIndex": 14,
+        "question": "随着现代农业科技快速发展、不断升级，农民的劳动强度大大减轻。关于智慧农业说法有误的是？",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_15",
+        "questionType": "choice",
+        "questionIndex": 15,
+        "question": "自小，我们就听着\"嫦娥奔月\"的故事长大，听过的古诗中，蕴含月亮的也不在少数，比如苏轼的《水调歌头》中那句：\"但愿人长久，千里共婵娟\"。面对浩瀚未知的太空，勇敢且智慧的中国人选择了奋勇向前。关于中国的探月工程，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_16",
+        "questionType": "choice",
+        "questionIndex": 16,
+        "question": "下列哪种方法被认为是减少塑料废弃物影响的有效措施？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_17",
+        "questionType": "choice",
+        "questionIndex": 17,
+        "question": "强对流天气行踪捉摸不透，爱在局部地区出没，他们脾气暴躁，破坏力强，能轻易破坏房屋，摧毁庄稼树木，损坏电信交通。关于强对流天气，说法错误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_18",
+        "questionType": "choice",
+        "questionIndex": 18,
+        "question": "在应对全球气候变化带来的食物安全问题时，科学家们正研究使用转基因技术来改良作物。以下哪项是转基因作物可能实现的目标？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_19",
+        "questionType": "choice",
+        "questionIndex": 19,
+        "question": "近年来，科学家们对于火星探索的兴趣越来越大。以下哪项是火星探测任务的重要目标？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_20",
+        "questionType": "choice",
+        "questionIndex": 20,
+        "question": "在日常生活中，以下哪一种材料最适合用来制作冰箱的内部隔热层？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_21",
+        "questionType": "choice",
+        "questionIndex": 21,
+        "question": "重庆单轨2号线李子坝站的单轨穿楼吸引了大量的外地游客慕名而来，作为名副其实的\"风景线\"，关于重庆单轨2号线说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_22",
+        "questionType": "choice",
+        "questionIndex": 22,
+        "question": "随着技术的发展，物联网（IoT）正在逐步渗透到各个领域。以下哪个应用展示了物联网技术在城市规划、环境科学和能源管理的综合应用？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_23",
+        "questionType": "choice",
+        "questionIndex": 23,
+        "question": "随着探月任务的不断推进，哪项技术的进步对于成功实现未来月球基地的建设至关重要？",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_24",
+        "questionType": "choice",
+        "questionIndex": 24,
+        "question": "我们每天被纷繁的声音包围，既有悦耳的音乐，也有令人讨厌的噪声。声音是我们感知世界的重要通道之一，关于声学知识，有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_25",
+        "questionType": "choice",
+        "questionIndex": 25,
+        "question": "以下哪种传感器主要用于检测物体与光的关系？",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_26",
+        "questionType": "choice",
+        "questionIndex": 26,
+        "question": "2024年8月，作为全球第十大、中国第一大沙漠的新疆塔克拉玛干沙漠突发洪水，洪水淹没至道路，汽车在道路上行进，如同在水中开船，很多车辆因此熄火。关于塔克拉玛干沙漠，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_27",
+        "questionType": "choice",
+        "questionIndex": 27,
+        "question": "下列哪种气体被认为是导致全球变暖的主要温室气体？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_28",
+        "questionType": "choice",
+        "questionIndex": 28,
+        "question": "近年来，钙钛矿太阳能电池因其高效和低成本受到了研究者的关注。与传统硅基太阳能电池相比，以下哪项是钙钛矿太阳能电池的显著优势？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_29",
+        "questionType": "choice",
+        "questionIndex": 29,
+        "question": "当你踩下脚踏车的脚踏板时，脚踏车前进的动力主要来自哪里？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_30",
+        "questionType": "choice",
+        "questionIndex": 30,
+        "question": "以下哪一项最能体现科学家的精神？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_31",
+        "questionType": "choice",
+        "questionIndex": 31,
+        "question": "春天来了，看着农田里人们忙碌的身影，你可能会随口背出这句诗：\"春种一粒粟，秋收万颗子。\"那么，关于种子变成粮食，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_32",
+        "questionType": "choice",
+        "questionIndex": 32,
+        "question": "为了让机器人能够根据环境状况自主决策，机器人编程中常使用\"控制结构\"来实现这一功能。以下哪种控制结构用于在不同条件下执行不同的代码块？",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_33",
+        "questionType": "choice",
+        "questionIndex": 33,
+        "question": "瓷器是我国伟大的发明创造，是我国对世界文明的伟大贡献之一。关于瓷器的说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_34",
+        "questionType": "choice",
+        "questionIndex": 34,
+        "question": "磁铁能在周围产生磁场，处在磁场里的铁制品能被磁铁吸引，这种吸引力叫做磁力。关于磁力的应用，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_35",
+        "questionType": "choice",
+        "questionIndex": 35,
+        "question": "在应对全球气候变化的研究中，以下哪种做法最佳体现了科学家的坚持和创新精神？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_36",
+        "questionType": "choice",
+        "questionIndex": 36,
+        "question": "当你用电池驱动的小车行驶时，电池中的能量是如何被利用的？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_37",
+        "questionType": "choice",
+        "questionIndex": 37,
+        "question": "近年来，3D打印技术在材料科学中取得了突破性进展。以下哪个领域已经开始成功应用3D打印技术？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_38",
+        "questionType": "choice",
+        "questionIndex": 38,
+        "question": "当今的科幻小说常常触及\"殖民外星\"这一主题，反映出现代科学技术发展的潜力和人类对太空探索的向往。就当前科学技术而言，以下哪项是实现人类外星殖民的主要挑战之一？",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_39",
+        "questionType": "choice",
+        "questionIndex": 39,
+        "question": "在2024年巴黎奥运会中，年仅14岁的中国小将崔宸曦获得第4名，首次参加奥运会她就创造了中国滑板奥运会历史最好成绩。关于滑板运动中的物理知识，有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_40",
+        "questionType": "choice",
+        "questionIndex": 40,
+        "question": "秋天来了，又到了丰收的季节，路边的绿化带里，绿化植物的果实也肉眼可见地成熟起来。石榴、李子、柿子、苹果、山楂……这些水果看起来和市场售卖的没有太大的区别，以下说法正确的是？",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_41",
+        "questionType": "choice",
+        "questionIndex": 41,
+        "question": "在人类与机器人交互设计中，使机器人能够自然地理解和执行语音命令是一个研究热点。以下哪种技术在机器人语音识别中发挥重要作用？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_42",
+        "questionType": "choice",
+        "questionIndex": 42,
+        "question": "一架新设计的飞机，要经过成千上万次测试。为了节约时间和金钱，人们发明了一种实验设备——风洞。关于风洞说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_43",
+        "questionType": "choice",
+        "questionIndex": 43,
+        "question": "近年来，可重复使用火箭技术的发展成为全球航天领域的热门话题。尤其是在商业航天领域，各国公司都在争相开发能够垂直起降的可重复使用火箭。而在这一过程中，10公里高度似乎成为了验证可重复火箭技术的重要\"门槛\"。以下说法有误的是？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_44",
+        "questionType": "choice",
+        "questionIndex": 44,
+        "question": "如今，中国已成为世界公认的桥梁大国。无论是数量、规模还是科技含量，中国都已创下多项世界纪录，而在这光辉名片的背后，离不开一代桥梁大师李国豪的贡献。同时，李国豪作为对同济大学影响最深远的校长之一，他的教育家风范也令后世敬仰。关于科学家的育人精神，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_45",
+        "questionType": "choice",
+        "questionIndex": 45,
+        "question": "与银河同框，和流星为伴，2024年最值得期待的彗星——紫金山-阿特拉斯彗星赚足了人们的眼球。紫金山-阿特拉斯彗星（国际编号C/2023 A3），于2023年1月9日被中国科学院紫金山天文台近地天体望远镜首次观测到，这也是紫金山天文台发现的第8颗彗星。关于彗星说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_46",
+        "questionType": "choice",
+        "questionIndex": 46,
+        "question": "在科幻写作中，许多作品探讨了人类与人工智能之间的未来关系。近年来，随着人工智能技术的迅猛发展，科幻作品中关于\"人工智能意识觉醒\"的主题引发了广泛讨论。以下哪种设定更符合当前科学界对于人工智能发展的实际状况？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_47",
+        "questionType": "choice",
+        "questionIndex": 47,
+        "question": "随着人工智能的快速发展，AI技术被广泛应用于多个领域。以下哪项应用展示了人工智能在生命科学、物质科学以及信息技术的综合应用？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_48",
+        "questionType": "choice",
+        "questionIndex": 48,
+        "question": "在安静的书房内，只有小酷龙认真翻阅书本的声音，但安静做作业的安奇奇认为小酷龙一直在发出噪音。关于噪音，下列说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_49",
+        "questionType": "choice",
+        "questionIndex": 49,
+        "question": "\"嫦娥六号\"从发射到采样返回，全过程进行了约53天，每个阶段环环相扣，每一个细节都不容忽视。科学家们迎难而上，勇于追逐梦想，终于完成了月背采样的艰巨任务，再一次刷新了月球探索的新高度。关于月背\"挖土\"说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      }
+    ],
+    "submitTime": "2026-03-11T14:27:00.578Z",
+    "timeUsed": 14,
+    "submitCount": 3,
+    "updatedAt": "2026-03-11T14:27:00.587Z",
+    "createdAt": "2026-03-11T14:24:27.344Z"
+  },
+  {
+    "name": "2",
+    "className": "2",
+    "studentNumber": "2",
+    "score": 0,
+    "choiceCorrectCount": 0,
+    "choiceWrongCount": 1,
+    "choiceUnansweredCount": 49,
+    "judgeCorrectCount": 0,
+    "judgeWrongCount": 0,
+    "judgeUnansweredCount": 0,
+    "correctCount": 0,
+    "wrongCount": 1,
+    "unansweredCount": 49,
+    "answerDetails": [
+      {
+        "questionId": "choice_0",
+        "questionType": "choice",
+        "questionIndex": 0,
+        "question": "当你把一根橡皮筋拉伸后再放开，橡皮筋会怎样？",
+        "studentAnswer": "1",
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": false
+      },
+      {
+        "questionId": "choice_1",
+        "questionType": "choice",
+        "questionIndex": 1,
+        "question": "当今的科幻小说常常触及\"殖民外星\"这一主题，反映出现代科学技术发展的潜力和人类对太空探索的向往。就当前科学技术而言，以下哪项是实现人类外星殖民的主要挑战之一？",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_2",
+        "questionType": "choice",
+        "questionIndex": 2,
+        "question": "当你用电池驱动的小车行驶时，电池中的能量是如何被利用的？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_3",
+        "questionType": "choice",
+        "questionIndex": 3,
+        "question": "随着服务机器人在家庭和商业环境中的广泛应用，编程中加入情感识别功能成为新的发展方向。以下哪项技术在提升机器人情感识别能力中起到了关键作用？",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_4",
+        "questionType": "choice",
+        "questionIndex": 4,
+        "question": "在人类与机器人交互设计中，使机器人能够自然地理解和执行语音命令是一个研究热点。以下哪种技术在机器人语音识别中发挥重要作用？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_5",
+        "questionType": "choice",
+        "questionIndex": 5,
+        "question": "在考虑建造一座跨海大桥时，下列哪种做法最能体现技术工程与社会的良性互动？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_6",
+        "questionType": "choice",
+        "questionIndex": 6,
+        "question": "2024年9月1日，在《开学第一课：可爱的中国》里，高原精灵雪豹闯进我们的视野。在青藏高原这片拥有独特地理特征和气候条件的土地上，雪豹以其独特的魅力和生存智慧，成为高原生态系统中不可或缺的一部分。下面有关高原生态系统说法正确的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_7",
+        "questionType": "choice",
+        "questionIndex": 7,
+        "question": "在日常生活中，以下哪一种材料最适合用来制作冰箱的内部隔热层？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_8",
+        "questionType": "choice",
+        "questionIndex": 8,
+        "question": "磁铁能在周围产生磁场，处在磁场里的铁制品能被磁铁吸引，这种吸引力叫做磁力。关于磁力的应用，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_9",
+        "questionType": "choice",
+        "questionIndex": 9,
+        "question": "如今，中国已成为世界公认的桥梁大国。无论是数量、规模还是科技含量，中国都已创下多项世界纪录，而在这光辉名片的背后，离不开一代桥梁大师李国豪的贡献。同时，李国豪作为对同济大学影响最深远的校长之一，他的教育家风范也令后世敬仰。关于科学家的育人精神，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_10",
+        "questionType": "choice",
+        "questionIndex": 10,
+        "question": "\"嫦娥六号\"从发射到采样返回，全过程进行了约53天，每个阶段环环相扣，每一个细节都不容忽视。科学家们迎难而上，勇于追逐梦想，终于完成了月背采样的艰巨任务，再一次刷新了月球探索的新高度。关于月背\"挖土\"说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_11",
+        "questionType": "choice",
+        "questionIndex": 11,
+        "question": "最近，小酷龙迷上了用视频记录生活，在小酷龙编辑部的一次集体出游中，小酷龙用相机拍下了大量的素材，但当他开始剪辑时，才发现大量的音频文件受损。于是小酷龙开始学习声音的科学知识，尝试给视频重新配音。下列有关声音的说法中，有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_12",
+        "questionType": "choice",
+        "questionIndex": 12,
+        "question": "在2024年巴黎奥运会中，年仅14岁的中国小将崔宸曦获得第4名，首次参加奥运会她就创造了中国滑板奥运会历史最好成绩。关于滑板运动中的物理知识，有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_13",
+        "questionType": "choice",
+        "questionIndex": 13,
+        "question": "新型二维材料石墨烯因其优异的性能在科技界备受瞩目。以下哪项特性是石墨烯的突出特点？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_14",
+        "questionType": "choice",
+        "questionIndex": 14,
+        "question": "随着人工智能的快速发展，AI技术被广泛应用于多个领域。以下哪项应用展示了人工智能在生命科学、物质科学以及信息技术的综合应用？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_15",
+        "questionType": "choice",
+        "questionIndex": 15,
+        "question": "2024年8月，作为全球第十大、中国第一大沙漠的新疆塔克拉玛干沙漠突发洪水，洪水淹没至道路，汽车在道路上行进，如同在水中开船，很多车辆因此熄火。关于塔克拉玛干沙漠，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_16",
+        "questionType": "choice",
+        "questionIndex": 16,
+        "question": "下列哪种方法被认为是减少塑料废弃物影响的有效措施？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_17",
+        "questionType": "choice",
+        "questionIndex": 17,
+        "question": "在过去，可可西里的生态环境遭受了严重破坏。而近年来，保护区的植被覆盖率得到了大幅提高，野生动物的数量也在恢复性地增加，这些成果都离不开守护者们的坚持与奉献。关于可可西里生命摇篮的守护者们，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_18",
+        "questionType": "choice",
+        "questionIndex": 18,
+        "question": "在应对全球气候变化带来的食物安全问题时，科学家们正研究使用转基因技术来改良作物。以下哪项是转基因作物可能实现的目标？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_19",
+        "questionType": "choice",
+        "questionIndex": 19,
+        "question": "随着现代农业科技快速发展、不断升级，农民的劳动强度大大减轻。关于智慧农业说法有误的是？",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_20",
+        "questionType": "choice",
+        "questionIndex": 20,
+        "question": "在安静的书房内，只有小酷龙认真翻阅书本的声音，但安静做作业的安奇奇认为小酷龙一直在发出噪音。关于噪音，下列说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_21",
+        "questionType": "choice",
+        "questionIndex": 21,
+        "question": "下列哪种能源被广泛认为是最清洁、最可持续的可再生能源之一？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_22",
+        "questionType": "choice",
+        "questionIndex": 22,
+        "question": "近年来，3D打印技术在材料科学中取得了突破性进展。以下哪个领域已经开始成功应用3D打印技术？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_23",
+        "questionType": "choice",
+        "questionIndex": 23,
+        "question": "一架新设计的飞机，要经过成千上万次测试。为了节约时间和金钱，人们发明了一种实验设备——风洞。关于风洞说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_24",
+        "questionType": "choice",
+        "questionIndex": 24,
+        "question": "随着探月任务的不断推进，哪项技术的进步对于成功实现未来月球基地的建设至关重要？",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_25",
+        "questionType": "choice",
+        "questionIndex": 25,
+        "question": "以下哪种传感器主要用于检测物体与光的关系？",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_26",
+        "questionType": "choice",
+        "questionIndex": 26,
+        "question": "以下哪一项最能体现科学家的精神？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_27",
+        "questionType": "choice",
+        "questionIndex": 27,
+        "question": "与银河同框，和流星为伴，2024年最值得期待的彗星——紫金山-阿特拉斯彗星赚足了人们的眼球。紫金山-阿特拉斯彗星（国际编号C/2023 A3），于2023年1月9日被中国科学院紫金山天文台近地天体望远镜首次观测到，这也是紫金山天文台发现的第8颗彗星。关于彗星说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_28",
+        "questionType": "choice",
+        "questionIndex": 28,
+        "question": "重庆单轨2号线李子坝站的单轨穿楼吸引了大量的外地游客慕名而来，作为名副其实的\"风景线\"，关于重庆单轨2号线说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_29",
+        "questionType": "choice",
+        "questionIndex": 29,
+        "question": "秋天来了，又到了丰收的季节，路边的绿化带里，绿化植物的果实也肉眼可见地成熟起来。石榴、李子、柿子、苹果、山楂……这些水果看起来和市场售卖的没有太大的区别，以下说法正确的是？",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_30",
+        "questionType": "choice",
+        "questionIndex": 30,
+        "question": "在科幻写作中，许多作品探讨了人类与人工智能之间的未来关系。近年来，随着人工智能技术的迅猛发展，科幻作品中关于\"人工智能意识觉醒\"的主题引发了广泛讨论。以下哪种设定更符合当前科学界对于人工智能发展的实际状况？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_31",
+        "questionType": "choice",
+        "questionIndex": 31,
+        "question": "近年来，钙钛矿太阳能电池因其高效和低成本受到了研究者的关注。与传统硅基太阳能电池相比，以下哪项是钙钛矿太阳能电池的显著优势？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_32",
+        "questionType": "choice",
+        "questionIndex": 32,
+        "question": "近年来，可重复使用火箭技术的发展成为全球航天领域的热门话题。尤其是在商业航天领域，各国公司都在争相开发能够垂直起降的可重复使用火箭。而在这一过程中，10公里高度似乎成为了验证可重复火箭技术的重要\"门槛\"。以下说法有误的是？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_33",
+        "questionType": "choice",
+        "questionIndex": 33,
+        "question": "在应对全球气候变化的研究中，以下哪种做法最佳体现了科学家的坚持和创新精神？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_34",
+        "questionType": "choice",
+        "questionIndex": 34,
+        "question": "为了让机器人能够根据环境状况自主决策，机器人编程中常使用\"控制结构\"来实现这一功能。以下哪种控制结构用于在不同条件下执行不同的代码块？",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_35",
+        "questionType": "choice",
+        "questionIndex": 35,
+        "question": "自小，我们就听着\"嫦娥奔月\"的故事长大，听过的古诗中，蕴含月亮的也不在少数，比如苏轼的《水调歌头》中那句：\"但愿人长久，千里共婵娟\"。面对浩瀚未知的太空，勇敢且智慧的中国人选择了奋勇向前。关于中国的探月工程，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_36",
+        "questionType": "choice",
+        "questionIndex": 36,
+        "question": "近年来，科学家们对于火星探索的兴趣越来越大。以下哪项是火星探测任务的重要目标？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_37",
+        "questionType": "choice",
+        "questionIndex": 37,
+        "question": "春天来了，看着农田里人们忙碌的身影，你可能会随口背出这句诗：\"春种一粒粟，秋收万颗子。\"那么，关于种子变成粮食，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_38",
+        "questionType": "choice",
+        "questionIndex": 38,
+        "question": "重庆，这座以\"火炉\"著称的城市，在今年夏天再次站上了全国\"热搜榜\"的巅峰。2024年重庆市持续高温天气突破70天，创下1949年以来新高。为了缓解这种极端的气象状况，重庆境内的多个地方纷纷启动了人工降雨措施。关于人工降雨，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_39",
+        "questionType": "choice",
+        "questionIndex": 39,
+        "question": "翻翻家里的医药箱，我们会发现有些大体积的药瓶，只用了不到三分之二的空间来装药，有的药瓶甚至只有几粒。关于这个现象，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_40",
+        "questionType": "choice",
+        "questionIndex": 40,
+        "question": "下列哪种气体被认为是导致全球变暖的主要温室气体？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_41",
+        "questionType": "choice",
+        "questionIndex": 41,
+        "question": "舌头能让我们感受到食物的味道，是因为舌头表面布满了味蕾。舌头上不同区域的味蕾，对不同味道的敏感度不同，以下说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_42",
+        "questionType": "choice",
+        "questionIndex": 42,
+        "question": "我们每天被纷繁的声音包围，既有悦耳的音乐，也有令人讨厌的噪声。声音是我们感知世界的重要通道之一，关于声学知识，有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_43",
+        "questionType": "choice",
+        "questionIndex": 43,
+        "question": "大力弘扬科学家勇攀高峰、敢为人先的创新精神。下列科学家与其主要成就的对应关系正确的是",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_44",
+        "questionType": "choice",
+        "questionIndex": 44,
+        "question": "以下哪项技术是电动汽车得以运行的核心技术？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_45",
+        "questionType": "choice",
+        "questionIndex": 45,
+        "question": "当你踩下脚踏车的脚踏板时，脚踏车前进的动力主要来自哪里？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_46",
+        "questionType": "choice",
+        "questionIndex": 46,
+        "question": "强对流天气行踪捉摸不透，爱在局部地区出没，他们脾气暴躁，破坏力强，能轻易破坏房屋，摧毁庄稼树木，损坏电信交通。关于强对流天气，说法错误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_47",
+        "questionType": "choice",
+        "questionIndex": 47,
+        "question": "随着技术的发展，物联网（IoT）正在逐步渗透到各个领域。以下哪个应用展示了物联网技术在城市规划、环境科学和能源管理的综合应用？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_48",
+        "questionType": "choice",
+        "questionIndex": 48,
+        "question": "硫，就像元素界的旅行者，它的足迹遍布整个地球。从火山岩释放出的硫磺（单质硫）到溶解在江河湖海水体中的硫酸盐；从空气里的二氧化硫到岩石中看起来类似黄金的黄铁矿（二硫化铁），硫元素的身影简直无处不在，关于硫元素说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_49",
+        "questionType": "choice",
+        "questionIndex": 49,
+        "question": "瓷器是我国伟大的发明创造，是我国对世界文明的伟大贡献之一。关于瓷器的说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      }
+    ],
+    "submitTime": "2026-03-11T14:36:57.364Z",
+    "timeUsed": 64,
+    "submitCount": 3,
+    "updatedAt": "2026-03-11T14:36:57.381Z",
+    "createdAt": "2026-03-11T14:35:25.838Z"
+  },
+  {
+    "name": "3",
+    "className": "3",
+    "studentNumber": "3",
+    "score": 0,
+    "choiceCorrectCount": 0,
+    "choiceWrongCount": 1,
+    "choiceUnansweredCount": 49,
+    "judgeCorrectCount": 0,
+    "judgeWrongCount": 0,
+    "judgeUnansweredCount": 0,
+    "correctCount": 0,
+    "wrongCount": 1,
+    "unansweredCount": 49,
+    "answerDetails": [
+      {
+        "questionId": "choice_0",
+        "questionType": "choice",
+        "questionIndex": 0,
+        "question": "春天来了，看着农田里人们忙碌的身影，你可能会随口背出这句诗：\"春种一粒粟，秋收万颗子。\"那么，关于种子变成粮食，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_1",
+        "questionType": "choice",
+        "questionIndex": 1,
+        "question": "随着技术的发展，物联网（IoT）正在逐步渗透到各个领域。以下哪个应用展示了物联网技术在城市规划、环境科学和能源管理的综合应用？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_2",
+        "questionType": "choice",
+        "questionIndex": 2,
+        "question": "在日常生活中，以下哪一种材料最适合用来制作冰箱的内部隔热层？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_3",
+        "questionType": "choice",
+        "questionIndex": 3,
+        "question": "以下哪一项最能体现科学家的精神？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_4",
+        "questionType": "choice",
+        "questionIndex": 4,
+        "question": "为了让机器人能够根据环境状况自主决策，机器人编程中常使用\"控制结构\"来实现这一功能。以下哪种控制结构用于在不同条件下执行不同的代码块？",
+        "studentAnswer": "0",
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": false
+      },
+      {
+        "questionId": "choice_5",
+        "questionType": "choice",
+        "questionIndex": 5,
+        "question": "近年来，钙钛矿太阳能电池因其高效和低成本受到了研究者的关注。与传统硅基太阳能电池相比，以下哪项是钙钛矿太阳能电池的显著优势？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_6",
+        "questionType": "choice",
+        "questionIndex": 6,
+        "question": "与银河同框，和流星为伴，2024年最值得期待的彗星——紫金山-阿特拉斯彗星赚足了人们的眼球。紫金山-阿特拉斯彗星（国际编号C/2023 A3），于2023年1月9日被中国科学院紫金山天文台近地天体望远镜首次观测到，这也是紫金山天文台发现的第8颗彗星。关于彗星说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_7",
+        "questionType": "choice",
+        "questionIndex": 7,
+        "question": "近年来，科学家们对于火星探索的兴趣越来越大。以下哪项是火星探测任务的重要目标？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_8",
+        "questionType": "choice",
+        "questionIndex": 8,
+        "question": "新型二维材料石墨烯因其优异的性能在科技界备受瞩目。以下哪项特性是石墨烯的突出特点？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_9",
+        "questionType": "choice",
+        "questionIndex": 9,
+        "question": "在应对全球气候变化带来的食物安全问题时，科学家们正研究使用转基因技术来改良作物。以下哪项是转基因作物可能实现的目标？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_10",
+        "questionType": "choice",
+        "questionIndex": 10,
+        "question": "舌头能让我们感受到食物的味道，是因为舌头表面布满了味蕾。舌头上不同区域的味蕾，对不同味道的敏感度不同，以下说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_11",
+        "questionType": "choice",
+        "questionIndex": 11,
+        "question": "下列哪种能源被广泛认为是最清洁、最可持续的可再生能源之一？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_12",
+        "questionType": "choice",
+        "questionIndex": 12,
+        "question": "当你踩下脚踏车的脚踏板时，脚踏车前进的动力主要来自哪里？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_13",
+        "questionType": "choice",
+        "questionIndex": 13,
+        "question": "2024年8月，作为全球第十大、中国第一大沙漠的新疆塔克拉玛干沙漠突发洪水，洪水淹没至道路，汽车在道路上行进，如同在水中开船，很多车辆因此熄火。关于塔克拉玛干沙漠，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_14",
+        "questionType": "choice",
+        "questionIndex": 14,
+        "question": "随着现代农业科技快速发展、不断升级，农民的劳动强度大大减轻。关于智慧农业说法有误的是？",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_15",
+        "questionType": "choice",
+        "questionIndex": 15,
+        "question": "在考虑建造一座跨海大桥时，下列哪种做法最能体现技术工程与社会的良性互动？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_16",
+        "questionType": "choice",
+        "questionIndex": 16,
+        "question": "当今的科幻小说常常触及\"殖民外星\"这一主题，反映出现代科学技术发展的潜力和人类对太空探索的向往。就当前科学技术而言，以下哪项是实现人类外星殖民的主要挑战之一？",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_17",
+        "questionType": "choice",
+        "questionIndex": 17,
+        "question": "随着探月任务的不断推进，哪项技术的进步对于成功实现未来月球基地的建设至关重要？",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_18",
+        "questionType": "choice",
+        "questionIndex": 18,
+        "question": "磁铁能在周围产生磁场，处在磁场里的铁制品能被磁铁吸引，这种吸引力叫做磁力。关于磁力的应用，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_19",
+        "questionType": "choice",
+        "questionIndex": 19,
+        "question": "\"嫦娥六号\"从发射到采样返回，全过程进行了约53天，每个阶段环环相扣，每一个细节都不容忽视。科学家们迎难而上，勇于追逐梦想，终于完成了月背采样的艰巨任务，再一次刷新了月球探索的新高度。关于月背\"挖土\"说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_20",
+        "questionType": "choice",
+        "questionIndex": 20,
+        "question": "硫，就像元素界的旅行者，它的足迹遍布整个地球。从火山岩释放出的硫磺（单质硫）到溶解在江河湖海水体中的硫酸盐；从空气里的二氧化硫到岩石中看起来类似黄金的黄铁矿（二硫化铁），硫元素的身影简直无处不在，关于硫元素说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_21",
+        "questionType": "choice",
+        "questionIndex": 21,
+        "question": "翻翻家里的医药箱，我们会发现有些大体积的药瓶，只用了不到三分之二的空间来装药，有的药瓶甚至只有几粒。关于这个现象，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_22",
+        "questionType": "choice",
+        "questionIndex": 22,
+        "question": "在科幻写作中，许多作品探讨了人类与人工智能之间的未来关系。近年来，随着人工智能技术的迅猛发展，科幻作品中关于\"人工智能意识觉醒\"的主题引发了广泛讨论。以下哪种设定更符合当前科学界对于人工智能发展的实际状况？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_23",
+        "questionType": "choice",
+        "questionIndex": 23,
+        "question": "强对流天气行踪捉摸不透，爱在局部地区出没，他们脾气暴躁，破坏力强，能轻易破坏房屋，摧毁庄稼树木，损坏电信交通。关于强对流天气，说法错误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_24",
+        "questionType": "choice",
+        "questionIndex": 24,
+        "question": "下列哪种方法被认为是减少塑料废弃物影响的有效措施？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_25",
+        "questionType": "choice",
+        "questionIndex": 25,
+        "question": "近年来，3D打印技术在材料科学中取得了突破性进展。以下哪个领域已经开始成功应用3D打印技术？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_26",
+        "questionType": "choice",
+        "questionIndex": 26,
+        "question": "秋天来了，又到了丰收的季节，路边的绿化带里，绿化植物的果实也肉眼可见地成熟起来。石榴、李子、柿子、苹果、山楂……这些水果看起来和市场售卖的没有太大的区别，以下说法正确的是？",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_27",
+        "questionType": "choice",
+        "questionIndex": 27,
+        "question": "最近，小酷龙迷上了用视频记录生活，在小酷龙编辑部的一次集体出游中，小酷龙用相机拍下了大量的素材，但当他开始剪辑时，才发现大量的音频文件受损。于是小酷龙开始学习声音的科学知识，尝试给视频重新配音。下列有关声音的说法中，有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_28",
+        "questionType": "choice",
+        "questionIndex": 28,
+        "question": "2024年9月1日，在《开学第一课：可爱的中国》里，高原精灵雪豹闯进我们的视野。在青藏高原这片拥有独特地理特征和气候条件的土地上，雪豹以其独特的魅力和生存智慧，成为高原生态系统中不可或缺的一部分。下面有关高原生态系统说法正确的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_29",
+        "questionType": "choice",
+        "questionIndex": 29,
+        "question": "自小，我们就听着\"嫦娥奔月\"的故事长大，听过的古诗中，蕴含月亮的也不在少数，比如苏轼的《水调歌头》中那句：\"但愿人长久，千里共婵娟\"。面对浩瀚未知的太空，勇敢且智慧的中国人选择了奋勇向前。关于中国的探月工程，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_30",
+        "questionType": "choice",
+        "questionIndex": 30,
+        "question": "在人类与机器人交互设计中，使机器人能够自然地理解和执行语音命令是一个研究热点。以下哪种技术在机器人语音识别中发挥重要作用？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_31",
+        "questionType": "choice",
+        "questionIndex": 31,
+        "question": "随着人工智能的快速发展，AI技术被广泛应用于多个领域。以下哪项应用展示了人工智能在生命科学、物质科学以及信息技术的综合应用？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_32",
+        "questionType": "choice",
+        "questionIndex": 32,
+        "question": "当你把一根橡皮筋拉伸后再放开，橡皮筋会怎样？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_33",
+        "questionType": "choice",
+        "questionIndex": 33,
+        "question": "下列哪种气体被认为是导致全球变暖的主要温室气体？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_34",
+        "questionType": "choice",
+        "questionIndex": 34,
+        "question": "在2024年巴黎奥运会中，年仅14岁的中国小将崔宸曦获得第4名，首次参加奥运会她就创造了中国滑板奥运会历史最好成绩。关于滑板运动中的物理知识，有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_35",
+        "questionType": "choice",
+        "questionIndex": 35,
+        "question": "在安静的书房内，只有小酷龙认真翻阅书本的声音，但安静做作业的安奇奇认为小酷龙一直在发出噪音。关于噪音，下列说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_36",
+        "questionType": "choice",
+        "questionIndex": 36,
+        "question": "以下哪项技术是电动汽车得以运行的核心技术？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_37",
+        "questionType": "choice",
+        "questionIndex": 37,
+        "question": "在过去，可可西里的生态环境遭受了严重破坏。而近年来，保护区的植被覆盖率得到了大幅提高，野生动物的数量也在恢复性地增加，这些成果都离不开守护者们的坚持与奉献。关于可可西里生命摇篮的守护者们，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_38",
+        "questionType": "choice",
+        "questionIndex": 38,
+        "question": "瓷器是我国伟大的发明创造，是我国对世界文明的伟大贡献之一。关于瓷器的说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_39",
+        "questionType": "choice",
+        "questionIndex": 39,
+        "question": "当你用电池驱动的小车行驶时，电池中的能量是如何被利用的？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_40",
+        "questionType": "choice",
+        "questionIndex": 40,
+        "question": "大力弘扬科学家勇攀高峰、敢为人先的创新精神。下列科学家与其主要成就的对应关系正确的是",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_41",
+        "questionType": "choice",
+        "questionIndex": 41,
+        "question": "随着服务机器人在家庭和商业环境中的广泛应用，编程中加入情感识别功能成为新的发展方向。以下哪项技术在提升机器人情感识别能力中起到了关键作用？",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_42",
+        "questionType": "choice",
+        "questionIndex": 42,
+        "question": "重庆，这座以\"火炉\"著称的城市，在今年夏天再次站上了全国\"热搜榜\"的巅峰。2024年重庆市持续高温天气突破70天，创下1949年以来新高。为了缓解这种极端的气象状况，重庆境内的多个地方纷纷启动了人工降雨措施。关于人工降雨，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_43",
+        "questionType": "choice",
+        "questionIndex": 43,
+        "question": "如今，中国已成为世界公认的桥梁大国。无论是数量、规模还是科技含量，中国都已创下多项世界纪录，而在这光辉名片的背后，离不开一代桥梁大师李国豪的贡献。同时，李国豪作为对同济大学影响最深远的校长之一，他的教育家风范也令后世敬仰。关于科学家的育人精神，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_44",
+        "questionType": "choice",
+        "questionIndex": 44,
+        "question": "一架新设计的飞机，要经过成千上万次测试。为了节约时间和金钱，人们发明了一种实验设备——风洞。关于风洞说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_45",
+        "questionType": "choice",
+        "questionIndex": 45,
+        "question": "重庆单轨2号线李子坝站的单轨穿楼吸引了大量的外地游客慕名而来，作为名副其实的\"风景线\"，关于重庆单轨2号线说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_46",
+        "questionType": "choice",
+        "questionIndex": 46,
+        "question": "在应对全球气候变化的研究中，以下哪种做法最佳体现了科学家的坚持和创新精神？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_47",
+        "questionType": "choice",
+        "questionIndex": 47,
+        "question": "以下哪种传感器主要用于检测物体与光的关系？",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_48",
+        "questionType": "choice",
+        "questionIndex": 48,
+        "question": "我们每天被纷繁的声音包围，既有悦耳的音乐，也有令人讨厌的噪声。声音是我们感知世界的重要通道之一，关于声学知识，有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_49",
+        "questionType": "choice",
+        "questionIndex": 49,
+        "question": "近年来，可重复使用火箭技术的发展成为全球航天领域的热门话题。尤其是在商业航天领域，各国公司都在争相开发能够垂直起降的可重复使用火箭。而在这一过程中，10公里高度似乎成为了验证可重复火箭技术的重要\"门槛\"。以下说法有误的是？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      }
+    ],
+    "submitTime": "2026-03-11T14:38:08.101Z",
+    "timeUsed": 14,
+    "submitCount": 1,
+    "createdAt": "2026-03-11T14:38:08.116Z"
+  },
+  {
+    "name": "4",
+    "className": "4",
+    "studentNumber": "4",
+    "score": 0,
+    "choiceCorrectCount": 0,
+    "choiceWrongCount": 1,
+    "choiceUnansweredCount": 49,
+    "judgeCorrectCount": 0,
+    "judgeWrongCount": 0,
+    "judgeUnansweredCount": 0,
+    "correctCount": 0,
+    "wrongCount": 1,
+    "unansweredCount": 49,
+    "answerDetails": [
+      {
+        "questionId": "choice_0",
+        "questionType": "choice",
+        "questionIndex": 0,
+        "question": "以下哪一项最能体现科学家的精神？",
+        "studentAnswer": "1",
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": false
+      },
+      {
+        "questionId": "choice_1",
+        "questionType": "choice",
+        "questionIndex": 1,
+        "question": "随着技术的发展，物联网（IoT）正在逐步渗透到各个领域。以下哪个应用展示了物联网技术在城市规划、环境科学和能源管理的综合应用？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_2",
+        "questionType": "choice",
+        "questionIndex": 2,
+        "question": "与银河同框，和流星为伴，2024年最值得期待的彗星——紫金山-阿特拉斯彗星赚足了人们的眼球。紫金山-阿特拉斯彗星（国际编号C/2023 A3），于2023年1月9日被中国科学院紫金山天文台近地天体望远镜首次观测到，这也是紫金山天文台发现的第8颗彗星。关于彗星说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_3",
+        "questionType": "choice",
+        "questionIndex": 3,
+        "question": "随着现代农业科技快速发展、不断升级，农民的劳动强度大大减轻。关于智慧农业说法有误的是？",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_4",
+        "questionType": "choice",
+        "questionIndex": 4,
+        "question": "在考虑建造一座跨海大桥时，下列哪种做法最能体现技术工程与社会的良性互动？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_5",
+        "questionType": "choice",
+        "questionIndex": 5,
+        "question": "2024年9月1日，在《开学第一课：可爱的中国》里，高原精灵雪豹闯进我们的视野。在青藏高原这片拥有独特地理特征和气候条件的土地上，雪豹以其独特的魅力和生存智慧，成为高原生态系统中不可或缺的一部分。下面有关高原生态系统说法正确的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_6",
+        "questionType": "choice",
+        "questionIndex": 6,
+        "question": "大力弘扬科学家勇攀高峰、敢为人先的创新精神。下列科学家与其主要成就的对应关系正确的是",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_7",
+        "questionType": "choice",
+        "questionIndex": 7,
+        "question": "当你用电池驱动的小车行驶时，电池中的能量是如何被利用的？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_8",
+        "questionType": "choice",
+        "questionIndex": 8,
+        "question": "磁铁能在周围产生磁场，处在磁场里的铁制品能被磁铁吸引，这种吸引力叫做磁力。关于磁力的应用，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_9",
+        "questionType": "choice",
+        "questionIndex": 9,
+        "question": "当你把一根橡皮筋拉伸后再放开，橡皮筋会怎样？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_10",
+        "questionType": "choice",
+        "questionIndex": 10,
+        "question": "下列哪种方法被认为是减少塑料废弃物影响的有效措施？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_11",
+        "questionType": "choice",
+        "questionIndex": 11,
+        "question": "我们每天被纷繁的声音包围，既有悦耳的音乐，也有令人讨厌的噪声。声音是我们感知世界的重要通道之一，关于声学知识，有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_12",
+        "questionType": "choice",
+        "questionIndex": 12,
+        "question": "在人类与机器人交互设计中，使机器人能够自然地理解和执行语音命令是一个研究热点。以下哪种技术在机器人语音识别中发挥重要作用？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_13",
+        "questionType": "choice",
+        "questionIndex": 13,
+        "question": "在科幻写作中，许多作品探讨了人类与人工智能之间的未来关系。近年来，随着人工智能技术的迅猛发展，科幻作品中关于\"人工智能意识觉醒\"的主题引发了广泛讨论。以下哪种设定更符合当前科学界对于人工智能发展的实际状况？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_14",
+        "questionType": "choice",
+        "questionIndex": 14,
+        "question": "近年来，3D打印技术在材料科学中取得了突破性进展。以下哪个领域已经开始成功应用3D打印技术？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_15",
+        "questionType": "choice",
+        "questionIndex": 15,
+        "question": "以下哪项技术是电动汽车得以运行的核心技术？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_16",
+        "questionType": "choice",
+        "questionIndex": 16,
+        "question": "下列哪种气体被认为是导致全球变暖的主要温室气体？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_17",
+        "questionType": "choice",
+        "questionIndex": 17,
+        "question": "近年来，可重复使用火箭技术的发展成为全球航天领域的热门话题。尤其是在商业航天领域，各国公司都在争相开发能够垂直起降的可重复使用火箭。而在这一过程中，10公里高度似乎成为了验证可重复火箭技术的重要\"门槛\"。以下说法有误的是？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_18",
+        "questionType": "choice",
+        "questionIndex": 18,
+        "question": "在日常生活中，以下哪一种材料最适合用来制作冰箱的内部隔热层？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_19",
+        "questionType": "choice",
+        "questionIndex": 19,
+        "question": "秋天来了，又到了丰收的季节，路边的绿化带里，绿化植物的果实也肉眼可见地成熟起来。石榴、李子、柿子、苹果、山楂……这些水果看起来和市场售卖的没有太大的区别，以下说法正确的是？",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_20",
+        "questionType": "choice",
+        "questionIndex": 20,
+        "question": "舌头能让我们感受到食物的味道，是因为舌头表面布满了味蕾。舌头上不同区域的味蕾，对不同味道的敏感度不同，以下说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_21",
+        "questionType": "choice",
+        "questionIndex": 21,
+        "question": "一架新设计的飞机，要经过成千上万次测试。为了节约时间和金钱，人们发明了一种实验设备——风洞。关于风洞说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_22",
+        "questionType": "choice",
+        "questionIndex": 22,
+        "question": "翻翻家里的医药箱，我们会发现有些大体积的药瓶，只用了不到三分之二的空间来装药，有的药瓶甚至只有几粒。关于这个现象，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_23",
+        "questionType": "choice",
+        "questionIndex": 23,
+        "question": "自小，我们就听着\"嫦娥奔月\"的故事长大，听过的古诗中，蕴含月亮的也不在少数，比如苏轼的《水调歌头》中那句：\"但愿人长久，千里共婵娟\"。面对浩瀚未知的太空，勇敢且智慧的中国人选择了奋勇向前。关于中国的探月工程，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_24",
+        "questionType": "choice",
+        "questionIndex": 24,
+        "question": "2024年8月，作为全球第十大、中国第一大沙漠的新疆塔克拉玛干沙漠突发洪水，洪水淹没至道路，汽车在道路上行进，如同在水中开船，很多车辆因此熄火。关于塔克拉玛干沙漠，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_25",
+        "questionType": "choice",
+        "questionIndex": 25,
+        "question": "\"嫦娥六号\"从发射到采样返回，全过程进行了约53天，每个阶段环环相扣，每一个细节都不容忽视。科学家们迎难而上，勇于追逐梦想，终于完成了月背采样的艰巨任务，再一次刷新了月球探索的新高度。关于月背\"挖土\"说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_26",
+        "questionType": "choice",
+        "questionIndex": 26,
+        "question": "随着服务机器人在家庭和商业环境中的广泛应用，编程中加入情感识别功能成为新的发展方向。以下哪项技术在提升机器人情感识别能力中起到了关键作用？",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_27",
+        "questionType": "choice",
+        "questionIndex": 27,
+        "question": "随着人工智能的快速发展，AI技术被广泛应用于多个领域。以下哪项应用展示了人工智能在生命科学、物质科学以及信息技术的综合应用？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_28",
+        "questionType": "choice",
+        "questionIndex": 28,
+        "question": "随着探月任务的不断推进，哪项技术的进步对于成功实现未来月球基地的建设至关重要？",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_29",
+        "questionType": "choice",
+        "questionIndex": 29,
+        "question": "为了让机器人能够根据环境状况自主决策，机器人编程中常使用\"控制结构\"来实现这一功能。以下哪种控制结构用于在不同条件下执行不同的代码块？",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_30",
+        "questionType": "choice",
+        "questionIndex": 30,
+        "question": "重庆，这座以\"火炉\"著称的城市，在今年夏天再次站上了全国\"热搜榜\"的巅峰。2024年重庆市持续高温天气突破70天，创下1949年以来新高。为了缓解这种极端的气象状况，重庆境内的多个地方纷纷启动了人工降雨措施。关于人工降雨，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_31",
+        "questionType": "choice",
+        "questionIndex": 31,
+        "question": "新型二维材料石墨烯因其优异的性能在科技界备受瞩目。以下哪项特性是石墨烯的突出特点？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_32",
+        "questionType": "choice",
+        "questionIndex": 32,
+        "question": "在应对全球气候变化带来的食物安全问题时，科学家们正研究使用转基因技术来改良作物。以下哪项是转基因作物可能实现的目标？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_33",
+        "questionType": "choice",
+        "questionIndex": 33,
+        "question": "当你踩下脚踏车的脚踏板时，脚踏车前进的动力主要来自哪里？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_34",
+        "questionType": "choice",
+        "questionIndex": 34,
+        "question": "在安静的书房内，只有小酷龙认真翻阅书本的声音，但安静做作业的安奇奇认为小酷龙一直在发出噪音。关于噪音，下列说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_35",
+        "questionType": "choice",
+        "questionIndex": 35,
+        "question": "最近，小酷龙迷上了用视频记录生活，在小酷龙编辑部的一次集体出游中，小酷龙用相机拍下了大量的素材，但当他开始剪辑时，才发现大量的音频文件受损。于是小酷龙开始学习声音的科学知识，尝试给视频重新配音。下列有关声音的说法中，有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_36",
+        "questionType": "choice",
+        "questionIndex": 36,
+        "question": "在过去，可可西里的生态环境遭受了严重破坏。而近年来，保护区的植被覆盖率得到了大幅提高，野生动物的数量也在恢复性地增加，这些成果都离不开守护者们的坚持与奉献。关于可可西里生命摇篮的守护者们，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_37",
+        "questionType": "choice",
+        "questionIndex": 37,
+        "question": "以下哪种传感器主要用于检测物体与光的关系？",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_38",
+        "questionType": "choice",
+        "questionIndex": 38,
+        "question": "近年来，钙钛矿太阳能电池因其高效和低成本受到了研究者的关注。与传统硅基太阳能电池相比，以下哪项是钙钛矿太阳能电池的显著优势？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_39",
+        "questionType": "choice",
+        "questionIndex": 39,
+        "question": "在应对全球气候变化的研究中，以下哪种做法最佳体现了科学家的坚持和创新精神？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_40",
+        "questionType": "choice",
+        "questionIndex": 40,
+        "question": "硫，就像元素界的旅行者，它的足迹遍布整个地球。从火山岩释放出的硫磺（单质硫）到溶解在江河湖海水体中的硫酸盐；从空气里的二氧化硫到岩石中看起来类似黄金的黄铁矿（二硫化铁），硫元素的身影简直无处不在，关于硫元素说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_41",
+        "questionType": "choice",
+        "questionIndex": 41,
+        "question": "重庆单轨2号线李子坝站的单轨穿楼吸引了大量的外地游客慕名而来，作为名副其实的\"风景线\"，关于重庆单轨2号线说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_42",
+        "questionType": "choice",
+        "questionIndex": 42,
+        "question": "近年来，科学家们对于火星探索的兴趣越来越大。以下哪项是火星探测任务的重要目标？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_43",
+        "questionType": "choice",
+        "questionIndex": 43,
+        "question": "瓷器是我国伟大的发明创造，是我国对世界文明的伟大贡献之一。关于瓷器的说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_44",
+        "questionType": "choice",
+        "questionIndex": 44,
+        "question": "下列哪种能源被广泛认为是最清洁、最可持续的可再生能源之一？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_45",
+        "questionType": "choice",
+        "questionIndex": 45,
+        "question": "如今，中国已成为世界公认的桥梁大国。无论是数量、规模还是科技含量，中国都已创下多项世界纪录，而在这光辉名片的背后，离不开一代桥梁大师李国豪的贡献。同时，李国豪作为对同济大学影响最深远的校长之一，他的教育家风范也令后世敬仰。关于科学家的育人精神，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_46",
+        "questionType": "choice",
+        "questionIndex": 46,
+        "question": "春天来了，看着农田里人们忙碌的身影，你可能会随口背出这句诗：\"春种一粒粟，秋收万颗子。\"那么，关于种子变成粮食，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_47",
+        "questionType": "choice",
+        "questionIndex": 47,
+        "question": "在2024年巴黎奥运会中，年仅14岁的中国小将崔宸曦获得第4名，首次参加奥运会她就创造了中国滑板奥运会历史最好成绩。关于滑板运动中的物理知识，有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_48",
+        "questionType": "choice",
+        "questionIndex": 48,
+        "question": "强对流天气行踪捉摸不透，爱在局部地区出没，他们脾气暴躁，破坏力强，能轻易破坏房屋，摧毁庄稼树木，损坏电信交通。关于强对流天气，说法错误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_49",
+        "questionType": "choice",
+        "questionIndex": 49,
+        "question": "当今的科幻小说常常触及\"殖民外星\"这一主题，反映出现代科学技术发展的潜力和人类对太空探索的向往。就当前科学技术而言，以下哪项是实现人类外星殖民的主要挑战之一？",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      }
+    ],
+    "submitTime": "2026-03-11T14:41:29.327Z",
+    "timeUsed": 13,
+    "submitCount": 1,
+    "createdAt": "2026-03-11T14:41:29.339Z"
+  },
+  {
+    "name": "5",
+    "className": "5",
+    "studentNumber": "5",
+    "score": 2,
+    "choiceCorrectCount": 1,
+    "choiceWrongCount": 0,
+    "choiceUnansweredCount": 49,
+    "judgeCorrectCount": 0,
+    "judgeWrongCount": 0,
+    "judgeUnansweredCount": 0,
+    "correctCount": 1,
+    "wrongCount": 0,
+    "unansweredCount": 49,
+    "answerDetails": [
+      {
+        "questionId": "choice_0",
+        "questionType": "choice",
+        "questionIndex": 0,
+        "question": "以下哪项技术是电动汽车得以运行的核心技术？",
+        "studentAnswer": 2,
+        "correctAnswer": 2,
+        "isCorrect": true,
+        "isUnanswered": false
+      },
+      {
+        "questionId": "choice_1",
+        "questionType": "choice",
+        "questionIndex": 1,
+        "question": "在应对全球气候变化的研究中，以下哪种做法最佳体现了科学家的坚持和创新精神？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_2",
+        "questionType": "choice",
+        "questionIndex": 2,
+        "question": "磁铁能在周围产生磁场，处在磁场里的铁制品能被磁铁吸引，这种吸引力叫做磁力。关于磁力的应用，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_3",
+        "questionType": "choice",
+        "questionIndex": 3,
+        "question": "硫，就像元素界的旅行者，它的足迹遍布整个地球。从火山岩释放出的硫磺（单质硫）到溶解在江河湖海水体中的硫酸盐；从空气里的二氧化硫到岩石中看起来类似黄金的黄铁矿（二硫化铁），硫元素的身影简直无处不在，关于硫元素说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_4",
+        "questionType": "choice",
+        "questionIndex": 4,
+        "question": "秋天来了，又到了丰收的季节，路边的绿化带里，绿化植物的果实也肉眼可见地成熟起来。石榴、李子、柿子、苹果、山楂……这些水果看起来和市场售卖的没有太大的区别，以下说法正确的是？",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_5",
+        "questionType": "choice",
+        "questionIndex": 5,
+        "question": "近年来，3D打印技术在材料科学中取得了突破性进展。以下哪个领域已经开始成功应用3D打印技术？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_6",
+        "questionType": "choice",
+        "questionIndex": 6,
+        "question": "当你把一根橡皮筋拉伸后再放开，橡皮筋会怎样？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_7",
+        "questionType": "choice",
+        "questionIndex": 7,
+        "question": "重庆，这座以\"火炉\"著称的城市，在今年夏天再次站上了全国\"热搜榜\"的巅峰。2024年重庆市持续高温天气突破70天，创下1949年以来新高。为了缓解这种极端的气象状况，重庆境内的多个地方纷纷启动了人工降雨措施。关于人工降雨，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_8",
+        "questionType": "choice",
+        "questionIndex": 8,
+        "question": "为了让机器人能够根据环境状况自主决策，机器人编程中常使用\"控制结构\"来实现这一功能。以下哪种控制结构用于在不同条件下执行不同的代码块？",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_9",
+        "questionType": "choice",
+        "questionIndex": 9,
+        "question": "在应对全球气候变化带来的食物安全问题时，科学家们正研究使用转基因技术来改良作物。以下哪项是转基因作物可能实现的目标？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_10",
+        "questionType": "choice",
+        "questionIndex": 10,
+        "question": "随着服务机器人在家庭和商业环境中的广泛应用，编程中加入情感识别功能成为新的发展方向。以下哪项技术在提升机器人情感识别能力中起到了关键作用？",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_11",
+        "questionType": "choice",
+        "questionIndex": 11,
+        "question": "如今，中国已成为世界公认的桥梁大国。无论是数量、规模还是科技含量，中国都已创下多项世界纪录，而在这光辉名片的背后，离不开一代桥梁大师李国豪的贡献。同时，李国豪作为对同济大学影响最深远的校长之一，他的教育家风范也令后世敬仰。关于科学家的育人精神，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_12",
+        "questionType": "choice",
+        "questionIndex": 12,
+        "question": "瓷器是我国伟大的发明创造，是我国对世界文明的伟大贡献之一。关于瓷器的说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_13",
+        "questionType": "choice",
+        "questionIndex": 13,
+        "question": "以下哪一项最能体现科学家的精神？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_14",
+        "questionType": "choice",
+        "questionIndex": 14,
+        "question": "在2024年巴黎奥运会中，年仅14岁的中国小将崔宸曦获得第4名，首次参加奥运会她就创造了中国滑板奥运会历史最好成绩。关于滑板运动中的物理知识，有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_15",
+        "questionType": "choice",
+        "questionIndex": 15,
+        "question": "\"嫦娥六号\"从发射到采样返回，全过程进行了约53天，每个阶段环环相扣，每一个细节都不容忽视。科学家们迎难而上，勇于追逐梦想，终于完成了月背采样的艰巨任务，再一次刷新了月球探索的新高度。关于月背\"挖土\"说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_16",
+        "questionType": "choice",
+        "questionIndex": 16,
+        "question": "近年来，可重复使用火箭技术的发展成为全球航天领域的热门话题。尤其是在商业航天领域，各国公司都在争相开发能够垂直起降的可重复使用火箭。而在这一过程中，10公里高度似乎成为了验证可重复火箭技术的重要\"门槛\"。以下说法有误的是？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_17",
+        "questionType": "choice",
+        "questionIndex": 17,
+        "question": "下列哪种方法被认为是减少塑料废弃物影响的有效措施？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_18",
+        "questionType": "choice",
+        "questionIndex": 18,
+        "question": "近年来，科学家们对于火星探索的兴趣越来越大。以下哪项是火星探测任务的重要目标？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_19",
+        "questionType": "choice",
+        "questionIndex": 19,
+        "question": "在日常生活中，以下哪一种材料最适合用来制作冰箱的内部隔热层？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_20",
+        "questionType": "choice",
+        "questionIndex": 20,
+        "question": "强对流天气行踪捉摸不透，爱在局部地区出没，他们脾气暴躁，破坏力强，能轻易破坏房屋，摧毁庄稼树木，损坏电信交通。关于强对流天气，说法错误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_21",
+        "questionType": "choice",
+        "questionIndex": 21,
+        "question": "随着技术的发展，物联网（IoT）正在逐步渗透到各个领域。以下哪个应用展示了物联网技术在城市规划、环境科学和能源管理的综合应用？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_22",
+        "questionType": "choice",
+        "questionIndex": 22,
+        "question": "在科幻写作中，许多作品探讨了人类与人工智能之间的未来关系。近年来，随着人工智能技术的迅猛发展，科幻作品中关于\"人工智能意识觉醒\"的主题引发了广泛讨论。以下哪种设定更符合当前科学界对于人工智能发展的实际状况？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_23",
+        "questionType": "choice",
+        "questionIndex": 23,
+        "question": "随着现代农业科技快速发展、不断升级，农民的劳动强度大大减轻。关于智慧农业说法有误的是？",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_24",
+        "questionType": "choice",
+        "questionIndex": 24,
+        "question": "下列哪种气体被认为是导致全球变暖的主要温室气体？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_25",
+        "questionType": "choice",
+        "questionIndex": 25,
+        "question": "下列哪种能源被广泛认为是最清洁、最可持续的可再生能源之一？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_26",
+        "questionType": "choice",
+        "questionIndex": 26,
+        "question": "在人类与机器人交互设计中，使机器人能够自然地理解和执行语音命令是一个研究热点。以下哪种技术在机器人语音识别中发挥重要作用？",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_27",
+        "questionType": "choice",
+        "questionIndex": 27,
+        "question": "大力弘扬科学家勇攀高峰、敢为人先的创新精神。下列科学家与其主要成就的对应关系正确的是",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_28",
+        "questionType": "choice",
+        "questionIndex": 28,
+        "question": "在安静的书房内，只有小酷龙认真翻阅书本的声音，但安静做作业的安奇奇认为小酷龙一直在发出噪音。关于噪音，下列说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_29",
+        "questionType": "choice",
+        "questionIndex": 29,
+        "question": "春天来了，看着农田里人们忙碌的身影，你可能会随口背出这句诗：\"春种一粒粟，秋收万颗子。\"那么，关于种子变成粮食，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_30",
+        "questionType": "choice",
+        "questionIndex": 30,
+        "question": "随着探月任务的不断推进，哪项技术的进步对于成功实现未来月球基地的建设至关重要？",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_31",
+        "questionType": "choice",
+        "questionIndex": 31,
+        "question": "翻翻家里的医药箱，我们会发现有些大体积的药瓶，只用了不到三分之二的空间来装药，有的药瓶甚至只有几粒。关于这个现象，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_32",
+        "questionType": "choice",
+        "questionIndex": 32,
+        "question": "在过去，可可西里的生态环境遭受了严重破坏。而近年来，保护区的植被覆盖率得到了大幅提高，野生动物的数量也在恢复性地增加，这些成果都离不开守护者们的坚持与奉献。关于可可西里生命摇篮的守护者们，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_33",
+        "questionType": "choice",
+        "questionIndex": 33,
+        "question": "当你踩下脚踏车的脚踏板时，脚踏车前进的动力主要来自哪里？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_34",
+        "questionType": "choice",
+        "questionIndex": 34,
+        "question": "2024年9月1日，在《开学第一课：可爱的中国》里，高原精灵雪豹闯进我们的视野。在青藏高原这片拥有独特地理特征和气候条件的土地上，雪豹以其独特的魅力和生存智慧，成为高原生态系统中不可或缺的一部分。下面有关高原生态系统说法正确的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_35",
+        "questionType": "choice",
+        "questionIndex": 35,
+        "question": "舌头能让我们感受到食物的味道，是因为舌头表面布满了味蕾。舌头上不同区域的味蕾，对不同味道的敏感度不同，以下说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_36",
+        "questionType": "choice",
+        "questionIndex": 36,
+        "question": "与银河同框，和流星为伴，2024年最值得期待的彗星——紫金山-阿特拉斯彗星赚足了人们的眼球。紫金山-阿特拉斯彗星（国际编号C/2023 A3），于2023年1月9日被中国科学院紫金山天文台近地天体望远镜首次观测到，这也是紫金山天文台发现的第8颗彗星。关于彗星说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_37",
+        "questionType": "choice",
+        "questionIndex": 37,
+        "question": "随着人工智能的快速发展，AI技术被广泛应用于多个领域。以下哪项应用展示了人工智能在生命科学、物质科学以及信息技术的综合应用？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_38",
+        "questionType": "choice",
+        "questionIndex": 38,
+        "question": "一架新设计的飞机，要经过成千上万次测试。为了节约时间和金钱，人们发明了一种实验设备——风洞。关于风洞说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_39",
+        "questionType": "choice",
+        "questionIndex": 39,
+        "question": "我们每天被纷繁的声音包围，既有悦耳的音乐，也有令人讨厌的噪声。声音是我们感知世界的重要通道之一，关于声学知识，有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_40",
+        "questionType": "choice",
+        "questionIndex": 40,
+        "question": "自小，我们就听着\"嫦娥奔月\"的故事长大，听过的古诗中，蕴含月亮的也不在少数，比如苏轼的《水调歌头》中那句：\"但愿人长久，千里共婵娟\"。面对浩瀚未知的太空，勇敢且智慧的中国人选择了奋勇向前。关于中国的探月工程，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_41",
+        "questionType": "choice",
+        "questionIndex": 41,
+        "question": "新型二维材料石墨烯因其优异的性能在科技界备受瞩目。以下哪项特性是石墨烯的突出特点？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_42",
+        "questionType": "choice",
+        "questionIndex": 42,
+        "question": "重庆单轨2号线李子坝站的单轨穿楼吸引了大量的外地游客慕名而来，作为名副其实的\"风景线\"，关于重庆单轨2号线说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_43",
+        "questionType": "choice",
+        "questionIndex": 43,
+        "question": "当你用电池驱动的小车行驶时，电池中的能量是如何被利用的？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_44",
+        "questionType": "choice",
+        "questionIndex": 44,
+        "question": "最近，小酷龙迷上了用视频记录生活，在小酷龙编辑部的一次集体出游中，小酷龙用相机拍下了大量的素材，但当他开始剪辑时，才发现大量的音频文件受损。于是小酷龙开始学习声音的科学知识，尝试给视频重新配音。下列有关声音的说法中，有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_45",
+        "questionType": "choice",
+        "questionIndex": 45,
+        "question": "在考虑建造一座跨海大桥时，下列哪种做法最能体现技术工程与社会的良性互动？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_46",
+        "questionType": "choice",
+        "questionIndex": 46,
+        "question": "2024年8月，作为全球第十大、中国第一大沙漠的新疆塔克拉玛干沙漠突发洪水，洪水淹没至道路，汽车在道路上行进，如同在水中开船，很多车辆因此熄火。关于塔克拉玛干沙漠，说法有误的是",
+        "studentAnswer": null,
+        "correctAnswer": 2,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_47",
+        "questionType": "choice",
+        "questionIndex": 47,
+        "question": "当今的科幻小说常常触及\"殖民外星\"这一主题，反映出现代科学技术发展的潜力和人类对太空探索的向往。就当前科学技术而言，以下哪项是实现人类外星殖民的主要挑战之一？",
+        "studentAnswer": null,
+        "correctAnswer": 3,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_48",
+        "questionType": "choice",
+        "questionIndex": 48,
+        "question": "以下哪种传感器主要用于检测物体与光的关系？",
+        "studentAnswer": null,
+        "correctAnswer": 0,
+        "isCorrect": false,
+        "isUnanswered": true
+      },
+      {
+        "questionId": "choice_49",
+        "questionType": "choice",
+        "questionIndex": 49,
+        "question": "近年来，钙钛矿太阳能电池因其高效和低成本受到了研究者的关注。与传统硅基太阳能电池相比，以下哪项是钙钛矿太阳能电池的显著优势？",
+        "studentAnswer": null,
+        "correctAnswer": 1,
+        "isCorrect": false,
+        "isUnanswered": true
+      }
+    ],
+    "submitTime": "2026-03-11T14:42:08.757Z",
+    "timeUsed": 9,
+    "submitCount": 1,
+    "createdAt": "2026-03-11T14:42:08.769Z"
+  }
+]
